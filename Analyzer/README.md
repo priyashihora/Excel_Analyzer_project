@@ -86,9 +86,9 @@ The goal is to demonstrate **applied Excel analytics** — formulas, charts, and
 ## 🏗️ Project Structure
 
 ```
-📦 project-2/
+📦 Analyzer/
 │
-├── 📊 PR2_Analyzer.xlsx      ← Main Excel workbook (entry point)
+├── 📊 Analyzer.xlsx      ← Main Excel workbook (entry point)
 ├── 🖼️ 1_DASHBOARD.png        ← Screenshot: Dashboard sheet
 ├── 🖼️ 2_DATASET.png          ← Screenshot: Sales_Data sheet
 ├── 🖼️ 3_LINEAR-REG.png       ← Screenshot: Regression_Analysis sheet
@@ -331,7 +331,7 @@ MIT License — Free to use, modify, and distribute with attribution.
 
 ### Priya Shihora
 
-[![GitHub](https://img.shields.io/badge/GitHub-yourhandle-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priya)
+[![GitHub](https://img.shields.io/badge/GitHub-yourhandle-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyashihora)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priya-shihora -686533312/)
 
 > *"A dashboard is only as good as the story it tells at a glance."*
